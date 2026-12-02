@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Nome Apelido</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    
+    <header>
+        <nav>
+            <a href="#inicio" data-pt="Início" data-en="Home">Início</a>
+            <a href="#sobre" data-pt="Sobre Mim" data-en="About Me">Sobre Mim</a>
+            <a href="#projectos" data-pt="Projectos" data-en="Projects">Projectos</a>
+            <a href="#contactos" data-pt="Contactos" data-en="Contact">Contactos</a>
+        </nav>
+        <div class="idioma">
+            <button onclick="mudarIdioma('pt')">PT</button>
+            <button onclick="mudarIdioma('en')">EN</button>
+        </div>
+    </header>
+
+    <main>
+
+      
+        <section id="inicio" class="inicio">
+            <h1>Nome Apelido</h1>
+            <p data-pt="Desenvolvedor Web" data-en="Web Developer">Desenvolvedor Web</p>
+            <img src="#">
+        </section>
+
+      
+        <section id="sobre">
+            <h2 data-pt="Sobre Mim" data-en="About Me">Sobre Mim</h2>
+            <div class="sobre">
+                <div>
+                    <p data-pt="Sou formando de Técnico de Suporte Informático e gosto de criar páginas web simples, organizadas e fáceis de usar."
+                       data-en="I am an IT Support Technician student and I enjoy building simple, organised and easy-to-use web pages.">
+                        Sou formando de Técnico de Suporte Informático e gosto de criar páginas web simples, organizadas e fáceis de usar.</p>
+                    <h3 data-pt="Interesses" data-en="Interests">Interesses</h3>
+                    <p data-pt="Tecnologia, redes de computadores e design de páginas web."
+                       data-en="Technology, computer networks and web page design.">
+                        Tecnologia, redes de computadores e design de páginas web.</p>
+                        
+                        
+                </div>
+                <div>
+                    <h3 data-pt="Habilidades" data-en="Skills">Habilidades</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li data-pt="Suporte informático" data-en="IT support">Suporte informático</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFÓLIO DE PROJECTOS -->
+        <section id="projectos">
+            <h2 data-pt="Portfólio de Projectos" data-en="Project Portfolio">Portfólio de Projectos</h2>
+            <div class="galeria">
+
+                <article class="projecto">
+                    <img src="imagens/projecto1.png" alt="Projecto 1">
+                    <h3 data-pt="Página de apresentação" data-en="Presentation page">Página de apresentação</h3>
+                    <p data-pt="Página simples com a minha apresentação, feita com HTML e CSS."
+                       data-en="Simple page with my introduction, built with HTML and CSS.">
+                        Página simples com a minha apresentação, feita com HTML e CSS.</p>
+                </article>
+
+                <article class="projecto">
+                    <img src="imagens/projecto2.png" alt="Projecto 2">
+                    <h3 data-pt="Formulário de contacto" data-en="Contact form">Formulário de contacto</h3>
+                    <p data-pt="Formulário com campos de texto, botões e efeitos ao passar o rato."
+                       data-en="Form with text fields, buttons and hover effects.">
+                        Formulário com campos de texto, botões e efeitos ao passar o rato.</p>
+                </article>
+
+                <article class="projecto">
+                    <img src="imagens/projecto3.png" alt="Projecto 3">
+                    <h3 data-pt="Horário da turma" data-en="Class timetable">Horário da turma</h3>
+                    <p data-pt="Tabela com o horário semanal, com células unidas e cores alternadas."
+                       data-en="Weekly timetable table with merged cells and alternating colours.">
+                        Tabela com o horário semanal, com células unidas e cores alternadas.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTACTOS -->
+        <section id="contactos">
+            <h2 data-pt="Contactos" data-en="Contact">Contactos</h2>
+            <ul class="contactos">
+                <li>Email: <a href="mailto:nome@exemplo.com">nome@exemplo.com</a></li>
+                <li><span data-pt="Telefone" data-en="Phone">Telefone</span>: <a href="tel:+258840000000">+258 84 000 0000</a></li>
+                <li><a href="https://www.facebook.com" target="_blank">Facebook</a></li>
+                <li><a href="https://www.linkedin.com" target="_blank">LinkedIn</a></li>
+                <li><a href="https://github.com" target="_blank">GitHub</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="ano"></span> Nome Apelido</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

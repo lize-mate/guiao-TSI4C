@@ -1,0 +1,170 @@
+
+:root {
+    --azul-escuro: #1f3a5f;
+    --azul: #2e75b6;
+    --claro: #f4f6f9;
+    --texto: #222222;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--claro);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: var(--azul-escuro);
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 24px;
+    background-color: var(--azul-escuro);
+    position: sticky;
+    top: 0;
+}
+
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffd666;
+}
+
+.idioma button {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 4px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.idioma button:hover {
+    background-color: var(--azul);
+}
+
+
+section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+.inicio {
+    text-align: center;
+    padding: 80px 24px;
+}
+
+.inicio h1 {
+    font-size: 42px;
+    margin-bottom: 0;
+}
+
+.inicio p {
+    font-size: 20px;
+    color: var(--azul);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}   
+
+.botao {
+    display: inline-block;
+    background-color: var(--azul);
+    color: white;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.botao:hover {
+    background-color: var(--azul-escuro);
+}
+
+
+.sobre {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.sobre div {
+    flex: 1;
+    min-width: 250px;
+}
+
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.projecto {
+    background-color: white;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.projecto:hover {
+    transform: translateY(-6px);
+}
+
+.projecto img {
+    width: 100%;
+    border-radius: 6px;
+    transition: transform 0.3s;
+}
+
+.projecto img:hover {
+    transform: scale(1.05);
+}
+
+
+.contactos {
+    list-style: none;
+    padding: 0;
+}
+
+.contactos a {
+    color: var(--azul);
+    transition: color 0.3s;
+}
+
+.contactos a:hover {
+    color: var(--azul-escuro);
+}
+
+
+footer {
+    text-align: center;
+    padding: 16px;
+    background-color: var(--azul-escuro);
+    color: white;
+}
